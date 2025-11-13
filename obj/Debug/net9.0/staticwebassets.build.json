@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6V6TX+gMWJYSeJh/WoRwGLyLH8o4X8OtuB9JkItdHO0=",
+  "Source": "QueueSpecialClinicApi",
+  "BasePath": "_content/QueueSpecialClinicApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

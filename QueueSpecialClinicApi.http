@@ -1,0 +1,6 @@
+@QueueSpecialClinicApi_HostAddress = http://localhost:5171
+
+GET {{QueueSpecialClinicApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
